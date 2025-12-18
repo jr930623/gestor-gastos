@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>| AllComposition</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <h1>Gestor de Gastos</h1>
+        <p class="subtitle">Control financiero personal</p>
+      </header>
+
+      <!-- Resumen -->
+      <section class="summary">
+        <div class="card">
+          <span>Ingresos</span>
+          <strong id="income">$0</strong>
+        </div>
+
+        <div class="card">
+          <span>Gastos</span>
+          <strong id="expense">$0</strong>
+        </div>
+
+        <div class="card">
+          <span>Saldo</span>
+          <strong id="total">$0</strong>
+        </div>
+      </section>
+
+      <!-- Formulario -->
+      <section class="form">
+        <input
+          type="text"
+          id="description"
+          placeholder="Descripción del movimiento"
+        />
+        <input type="number" id="amount" placeholder="Monto" />
+        <select id="type">
+          <option value="ingreso">Ingreso</option>
+          <option value="gasto">Gasto</option>
+        </select>
+        <button id="add-btn">Agregar movimiento</button>
+      </section>
+
+      <!-- Lista -->
+      <section class="list">
+        <h3>Movimientos</h3>
+        <ul id="transactions"></ul>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
